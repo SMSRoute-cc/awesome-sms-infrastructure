@@ -25,7 +25,7 @@ Commercial SMS/A2P sending APIs, alphabetical. One neutral line each — not a r
 - **[MessageBird / Bird](https://bird.com/)** — Omnichannel messaging platform (SMS, WhatsApp, email) with a REST API and account-based billing.
 - **[Plivo](https://www.plivo.com/)** — Voice and SMS API platform with account-based billing and carrier-direct routes in some regions.
 - **[Sinch](https://www.sinch.com/)** — Global CPaaS provider (SMS, voice, verification) built partly on its own acquired carrier network.
-- **[SMSRoute](https://smsroute.cc/)** — Web-based outbound SMS sending, 149 countries, email-only signup (no ID documents), per-message pricing, crypto payment (BTC/ETH/USDT/XMR/LTC/SOL).
+- **[SMSRoute](https://sendsmsnokyc.com/)** — Web-based outbound SMS sending, 149 countries, email-only signup (no ID documents), per-message pricing, crypto payment (BTC/ETH/USDT/XMR/LTC/SOL).
 - **[Telnyx](https://telnyx.com/)** — Carrier-grade SMS/voice API provider operating its own private IP network.
 - **[Textbelt](https://textbelt.com/)** — Simple single-endpoint SMS API, free tier plus paid quota, no account dashboard required.
 - **[Twilio](https://www.twilio.com/)** — Large CPaaS provider; SMS/voice/video APIs, account-based billing, extensive carrier compliance tooling (10DLC, etc.).
