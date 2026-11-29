@@ -51,6 +51,7 @@ Commercial SMS/A2P sending APIs, alphabetical. One neutral line each — not a r
 - **[smsroute-open-datasets](https://github.com/SMSRoute-cc/smsroute-open-datasets)** — dated JSON snapshots of published SMS pricing and sender-ID/registration rules.
 - **[SMSRoute open data API](https://smsroute-cc.github.io/api/v1/)** — the live version of the same data (`prices.json` / `countries.json` / `coverage.json`).
 - **[libphonenumber](https://github.com/google/libphonenumber)** — Google's phone-number metadata + parsing/formatting/validation library; the closest thing to an open dataset of real-world numbering-plan formats.
+- **[us-texting-laws](https://github.com/Zentarai/us-texting-laws)**: US state rules for business and marketing texts (allowed hours, Sunday and holiday limits, lawsuit terms, statute citations) for the 22 states with their own law, as JSON and CSV with a small hours-check helper. CC BY 4.0.
 
 ## Testing & debugging tools
 
